@@ -1,0 +1,6 @@
+streamlit
+pandas
+openpyxl
+speechrecognition
+pyaudio
+google-generativeai
